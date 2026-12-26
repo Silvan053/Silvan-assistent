@@ -1,0 +1,102 @@
+<!DOCTYPE html>
+<html lang="nl">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Documentatie – Silvan Assistant</title>
+  <link rel="stylesheet" href="../css/style.css" />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet" />
+</head>
+<body>
+  <nav class="navbar">
+    <div class="container nav-inner">
+      <a href="../index.html" class="logo"><span class="logo-icon">✦</span> Silvan Assistant</a>
+      <ul class="nav-links">
+        <li><a href="../index.html">Home</a></li>
+        <li><a href="features.html">Features</a></li>
+        <li><a href="templates.html">Templates</a></li>
+        <li><a href="dashboard.html">Dashboard</a></li>
+        <li><a href="docs.html" class="active">Documentatie</a></li>
+        <li><a href="install.html" class="btn btn-sm">Installeren</a></li>
+      </ul>
+      <button class="mobile-toggle">☰</button>
+    </div>
+  </nav>
+
+  <div class="container">
+    <div class="page-header">
+      <h1>Documentatie</h1>
+      <p>Technische referenties en architectuur</p>
+    </div>
+
+    <div class="content-block">
+      <h2>Projectstructuur (Bot)</h2>
+      <pre>silvan-assistant/
+├── main.py
+├── config/          # Settings, constants, module registry
+├── bot/cogs/        # XP, economy, moderation, tickets, templates…
+├── template_engine/ # Loader, creator, installer, schema
+├── database/        # SQLite connection + tables
+├── graphics/        # Pillow rankcards
+├── templates/       # JSON templates
+├── utils/           # Embeds, logging
+├── requirements.txt
+└── .env.example</pre>
+    </div>
+
+    <div class="content-block">
+      <h2>Module Registry</h2>
+      <p>
+        Elke feature (XP, economy, tickets, …) registreert zich in
+        <code>config/modules_registry.py</code>. De template-engine gebruikt dit om
+        automatisch tabellen, config-keys, kanalen en rollen te activeren.
+      </p>
+    </div>
+
+    <div class="content-block">
+      <h2>Environment variables</h2>
+      <pre>DISCORD_TOKEN=...
+DISCORD_CLIENT_ID=...
+DISCORD_CLIENT_SECRET=...   # voor OAuth2 dashboard
+OWNER_ID=...
+DATABASE_PATH=data/silvan.db
+API_SECRET_KEY=...
+DASHBOARD_URL=...
+OAUTH_REDIRECT_URI=...</pre>
+    </div>
+
+    <div class="content-block">
+      <h2>Website + API (later)</h2>
+      <p>
+        De website is statisch (GitHub Pages). Voor live data:
+      </p>
+      <ul>
+        <li>FastAPI backend op dezelfde host als de bot</li>
+        <li>Discord OAuth2 login</li>
+        <li>API-endpoints beveiligd met sessie + guild-permissie checks</li>
+        <li>Geen bot-token in de frontend</li>
+      </ul>
+      <p>De API-map in de bot is voorbereid voor deze uitbreiding.</p>
+    </div>
+
+    <div class="content-block">
+      <h2>Design tokens</h2>
+      <ul>
+        <li>Primair: <code>#0B1426</code></li>
+        <li>Secundair: <code>#1A2A4A</code></li>
+        <li>Accent: <code>#3B82F6</code></li>
+        <li>Card: <code>#1E293B</code></li>
+        <li>Tekst: <code>#F1F5F9</code> / muted <code>#94A3B8</code></li>
+      </ul>
+    </div>
+  </div>
+
+  <footer class="footer">
+    <div class="container footer-inner">
+      <div class="footer-brand"><span class="logo-icon">✦</span> Silvan Assistant</div>
+      <p class="footer-copy">© 2026 Silvan Assistant</p>
+    </div>
+  </footer>
+  <script src="../js/main.js"></script>
+</body>
+</html>
