@@ -1,0 +1,89 @@
+<!DOCTYPE html>
+<html lang="nl">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Dashboard – Silvan Assistant</title>
+  <link rel="stylesheet" href="../css/style.css" />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet" />
+</head>
+<body>
+  <nav class="navbar">
+    <div class="container nav-inner">
+      <a href="../index.html" class="logo"><span class="logo-icon">✦</span> Silvan Assistant</a>
+      <ul class="nav-links">
+        <li><a href="../index.html">Home</a></li>
+        <li><a href="features.html">Features</a></li>
+        <li><a href="templates.html">Templates</a></li>
+        <li><a href="dashboard.html" class="active">Dashboard</a></li>
+        <li><a href="docs.html">Documentatie</a></li>
+        <li><a href="install.html" class="btn btn-sm">Installeren</a></li>
+      </ul>
+      <button class="mobile-toggle">☰</button>
+    </div>
+  </nav>
+
+  <div class="container">
+    <div class="page-header">
+      <h1>Dashboard</h1>
+      <p>Overzicht van je community (voorbeeldweergave – live data via bot-API)</p>
+    </div>
+
+    <div class="dash-layout">
+      <aside class="dash-sidebar">
+        <a href="#" class="active">📊 Overzicht</a>
+        <a href="#">👥 Leden</a>
+        <a href="#">✨ XP & Levels</a>
+        <a href="#">🪙 Economie</a>
+        <a href="#">🛡️ Moderatie</a>
+        <a href="#">🎫 Tickets</a>
+        <a href="#">👔 Staff</a>
+        <a href="#">📋 Templates</a>
+        <a href="#">⚙️ Instellingen</a>
+      </aside>
+
+      <main class="dash-main">
+        <h2 style="margin-bottom:1rem">Server Overzicht</h2>
+        <div class="dash-stats">
+          <div class="dash-stat">
+            <div class="value">1.2k</div>
+            <div class="label">Leden</div>
+          </div>
+          <div class="dash-stat">
+            <div class="value">48</div>
+            <div class="label">Online</div>
+          </div>
+          <div class="dash-stat">
+            <div class="value">342</div>
+            <div class="label">Berichten vandaag</div>
+          </div>
+          <div class="dash-stat">
+            <div class="value">12</div>
+            <div class="label">Open tickets</div>
+          </div>
+        </div>
+
+        <div class="content-block" style="margin:0; border:none; padding:0; background:transparent">
+          <h3 style="margin-bottom:0.75rem">Live data koppelen</h3>
+          <p>
+            Dit is een <strong>statische preview</strong> voor GitHub Pages.
+            Voor echte statistieken, XP-leaderboards en moderatielogs verbind je de website
+            met de bot-API (FastAPI op je bot-host) via Discord OAuth2.
+          </p>
+          <p style="margin-top:0.75rem">
+            Zie <a href="docs.html">Documentatie</a> voor de API-setup en OAuth2-configuratie.
+          </p>
+        </div>
+      </main>
+    </div>
+  </div>
+
+  <footer class="footer">
+    <div class="container footer-inner">
+      <div class="footer-brand"><span class="logo-icon">✦</span> Silvan Assistant</div>
+      <p class="footer-copy">© 2026 Silvan Assistant</p>
+    </div>
+  </footer>
+  <script src="../js/main.js"></script>
+</body>
+</html>

@@ -1,0 +1,102 @@
+<!DOCTYPE html>
+<html lang="nl">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Installeren – Silvan Assistant</title>
+  <link rel="stylesheet" href="../css/style.css" />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet" />
+</head>
+<body>
+  <nav class="navbar">
+    <div class="container nav-inner">
+      <a href="../index.html" class="logo"><span class="logo-icon">✦</span> Silvan Assistant</a>
+      <ul class="nav-links">
+        <li><a href="../index.html">Home</a></li>
+        <li><a href="features.html">Features</a></li>
+        <li><a href="templates.html">Templates</a></li>
+        <li><a href="dashboard.html">Dashboard</a></li>
+        <li><a href="docs.html">Documentatie</a></li>
+        <li><a href="install.html" class="btn btn-sm active">Installeren</a></li>
+      </ul>
+      <button class="mobile-toggle">☰</button>
+    </div>
+  </nav>
+
+  <div class="container">
+    <div class="page-header">
+      <h1>Installatiehandleiding</h1>
+      <p>Stap voor stap – ook zonder programmeerervaring</p>
+    </div>
+
+    <div class="content-block">
+      <h2>1. Python installeren</h2>
+      <p>Download Python 3.11 of 3.12 van <a href="https://www.python.org/downloads/" target="_blank">python.org</a>.</p>
+      <p><strong>Belangrijk:</strong> vink “Add Python to PATH” aan tijdens de installatie.</p>
+    </div>
+
+    <div class="content-block">
+      <h2>2. Discord Bot aanmaken</h2>
+      <ol>
+        <li>Ga naar <a href="https://discord.com/developers/applications" target="_blank">Discord Developer Portal</a></li>
+        <li>Klik <strong>New Application</strong> → geef een naam</li>
+        <li>Ga naar <strong>Bot</strong> → Add Bot</li>
+        <li>Zet alle <strong>Privileged Gateway Intents</strong> aan</li>
+        <li>Kopieer de <strong>Token</strong></li>
+        <li>OAuth2 → URL Generator → scopes: <code>bot</code> + <code>applications.commands</code></li>
+        <li>Permissions: Administrator (of de nodige rechten)</li>
+        <li>Open de URL en nodig de bot uit op je server</li>
+      </ol>
+    </div>
+
+    <div class="content-block">
+      <h2>3. Project instellen</h2>
+      <ol>
+        <li>Download en pak de bot-zip uit</li>
+        <li>Kopieer <code>.env.example</code> naar <code>.env</code></li>
+        <li>Vul in:
+          <pre>DISCORD_TOKEN=jouw_token
+DISCORD_CLIENT_ID=jouw_client_id
+OWNER_ID=jouw_discord_user_id</pre>
+        </li>
+        <li>Open een terminal in de projectmap:
+          <pre>python -m venv venv
+venv\Scripts\activate          # Windows
+# source venv/bin/activate     # Mac/Linux
+pip install -r requirements.txt
+python main.py</pre>
+        </li>
+      </ol>
+    </div>
+
+    <div class="content-block">
+      <h2>4. Website (GitHub Pages)</h2>
+      <ol>
+        <li>Maak een nieuw GitHub repository</li>
+        <li>Upload alle bestanden uit de <strong>website-zip</strong></li>
+        <li>Ga naar Settings → Pages</li>
+        <li>Source: Deploy from a branch → Branch: <code>main</code> → folder: <code>/</code> (root)</li>
+        <li>Save – na 1–2 minuten is de site live op <code>https://jouw-username.github.io/repo-naam/</code></li>
+      </ol>
+    </div>
+
+    <div class="content-block">
+      <h2>5. Eerste commands</h2>
+      <ul>
+        <li><code>/help</code> – overzicht</li>
+        <li><code>/template load use_example:True</code> – installeer Gaming template</li>
+        <li><code>/ticket-panel</code> – plaats ticket panel</li>
+        <li><code>/rank</code> – bekijk rankcard</li>
+      </ul>
+    </div>
+  </div>
+
+  <footer class="footer">
+    <div class="container footer-inner">
+      <div class="footer-brand"><span class="logo-icon">✦</span> Silvan Assistant</div>
+      <p class="footer-copy">© 2026 Silvan Assistant</p>
+    </div>
+  </footer>
+  <script src="../js/main.js"></script>
+</body>
+</html>
